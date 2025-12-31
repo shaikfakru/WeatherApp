@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    /* Ensure the water droplet image covers the whole screen */
+    background-image: url("https://t3.ftcdn.net/jpg/05/78/59/02/360_F_578590297_X35QDlMCDMHgLcETHNKhWcEyh0gBUFwa.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 350px; /* Increased slightly to fit the result */
+    width: 300px;
+    gap: 15px;
+    
+    /* GLASSMORPHISM STYLES */
+    background: rgba(255, 255, 255, 0.15); /* Semi-transparent white */
+    backdrop-filter: blur(8px); /* Blurs the background behind the box */
+    border: 1px solid rgba(255, 255, 255, 0.5); /* Subtle white border */
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1); /* Soft shadow */
+    
+    border-radius: 20px;
+    padding: 20px; /* Fixed 'auto' to a valid number */
+    color: white; /* Make text white to read better on dark drops */
+    text-shadow: 1px 1px 2px black; /* Shadow helps text pop */
+    color: black;
+}
+
+#cityInput {
+    height: 35px;
+    width: 100%;
+    border-radius: 10px;
+    border: none;
+    padding: 10px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+button {
+    padding: 8px 20px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background-color: rgba(255, 255, 255, 0.9);
+    font-weight: bold;
+}
+
+#result {
+    text-align: center;
+    margin-top: 10px;
+}
